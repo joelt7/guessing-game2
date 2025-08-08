@@ -1,0 +1,45 @@
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+<body>
+
+
+   <h1>Gussing Game</h1>
+
+   <h2>Guess a number between 1 and 10</h2>
+
+
+   <input type="number" id="guess" placeholder="Enter your guess">
+   <button onclick="submit()">Submit</button>
+  
+</body>
+
+
+<script>
+  
+   const emojis = ["😀", "😂", "😍", "🤔", "🥳", "😎", "😢", "😡", "👍", "🙏"];
+   
+   function submit() {
+      const randomNumber=9;
+        const guess = document.getElementById("guess").value;
+   
+         if (guess == randomNumber) {
+
+            alert("Congratulations! You guessed the correct number! " + emojis[9]);
+            } 
+            else if (guess < randomNumber) {
+                alert("Too low! Try again. " + emojis[0]);
+                } 
+                else if (guess > randomNumber) {
+                alert("Too high! Try again. " + emojis[1]);
+                } 
+                else {
+                alert("Please enter a valid number between 1 and 10. " + emojis[2]);
+                }
+            }
+
+</script>
+</html>
